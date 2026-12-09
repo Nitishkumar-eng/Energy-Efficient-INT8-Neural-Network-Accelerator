@@ -1,3 +1,4 @@
+`timescale 1ns/1ps
 // One packet computes LANES output neurons. Lane zero occupies the low bits.
 module int8_accel #(
     parameter integer LANES = 4,
