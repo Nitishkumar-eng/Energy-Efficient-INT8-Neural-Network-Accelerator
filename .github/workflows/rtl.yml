@@ -1,0 +1,21 @@
+name: RTL regression and synthesis
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - run: make all
+      - run: make waves
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: accelerator-results
+          path: |
+            build/*.log
+            build/*.vcd
+            build/netlist.json

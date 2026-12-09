@@ -1,0 +1,25 @@
+SEEDS ?= 17 101 2027
+.PHONY: all test synth waves
+all: test synth
+
+build:
+	mkdir -p build
+
+build/sim: rtl/int8_accel.sv sim/tb.sv | build
+	iverilog -g2012 -Wall -s tb -o $@ $^
+
+test: build/sim
+	@set -e; for seed in $(SEEDS); do \
+		python3 sim/vectors.py $$seed build/vectors.txt; \
+		vvp build/sim +seed=$$seed > build/run-$$seed.log || { cat build/run-$$seed.log; exit 1; }; \
+		cat build/run-$$seed.log; \
+		grep -q '^PASS ' build/run-$$seed.log; \
+	done
+
+waves: build/sim
+	python3 sim/vectors.py 17 build/vectors.txt
+	vvp build/sim +seed=17 +waves
+
+synth: | build
+	yosys -ql build/synthesis.log -p 'read_verilog -sv rtl/int8_accel.sv; synth -top int8_accel; check -assert; stat; write_json build/netlist.json'
+	tail -35 build/synthesis.log
