@@ -2,6 +2,14 @@
 
 [Reproducible GitHub Actions run](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/runs/48378422246) · [Testbench](../sim/tb.sv) · [Vector generator](../sim/vectors.py)
 
+## Hardware inference
+
+[Passing network simulation and synthesis](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/runs/48381363094) · [Network testbench](../sim/tb_network.sv) · [Captured VCD](waveforms/inference.vcd)
+
+The controller completed 337 inferences with 11 cycles from accepted input to registered output valid. One model runs the 81-point absolute-value grid with zero padding. Sixteen additional models each run 16 random feature vectors using seed 2027. The bench compares hidden and final bytes with Python, pauses configuration, resets during computation and stalls the output for up to three cycles. These checks are separate from the standalone tile regression below.
+
+Run `make network` to generate `build/network.log`, `build/network-synth.log` and `build/network.json`. Both synthesis targets run Yosys structural checks. To recreate the plots, run `make waves` followed by `python3 sim/render.py`. The figures omit model loading and use the first grid sample.
+
 ## What changed when inputs became sparse?
 
 | Zero activations | Enabled lane operations / candidate operations | Baseline bit flips | Isolated bit flips | Reduction |

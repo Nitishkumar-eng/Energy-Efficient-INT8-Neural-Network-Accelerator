@@ -1,0 +1,187 @@
+$date
+	Wed Dec  9 19:04:18 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_network $end
+$var reg 1 ! clk $end
+$upscope $end
+$scope module tb_network $end
+$var reg 1 " rst_n $end
+$upscope $end
+$scope module tb_network $end
+$var reg 1 # in_valid $end
+$upscope $end
+$scope module tb_network $end
+$var wire 1 $ in_ready $end
+$upscope $end
+$scope module tb_network $end
+$var reg 32 % features [31:0] $end
+$upscope $end
+$scope module tb_network $end
+$var wire 3 & state [2:0] $end
+$upscope $end
+$scope module tb_network $end
+$var wire 2 ' column [1:0] $end
+$upscope $end
+$scope module tb_network $end
+$var wire 8 ( activation [7:0] $end
+$upscope $end
+$scope module tb_network $end
+$var wire 4 ) enabled [3:0] $end
+$upscope $end
+$scope module tb_network $end
+$var wire 32 * operands [31:0] $end
+$upscope $end
+$scope module tb_network $end
+$var wire 1 + tile_valid $end
+$upscope $end
+$scope module tb_network $end
+$var wire 32 , vector_reg [31:0] $end
+$upscope $end
+$scope module tb_network $end
+$var wire 1 - out_valid $end
+$upscope $end
+$scope module tb_network $end
+$var reg 1 . out_ready $end
+$upscope $end
+$scope module tb_network $end
+$var wire 32 / scores [31:0] $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#210000
+$dumpvars
+b0 /
+0.
+0-
+b0 ,
+0+
+b0 *
+b0 )
+b0 (
+b0 '
+b0 &
+b1011111101 %
+1$
+1#
+1"
+0!
+$end
+#215000
+0$
+b1 &
+b11111101 (
+b1011111101 ,
+1!
+#220000
+b0 %
+0#
+0!
+#225000
+b1111110111111101 *
+b11 )
+b10 (
+b1 '
+1!
+#230000
+0!
+#235000
+b0 (
+b10 '
+b10000000101111110111111101 *
+b1100 )
+1!
+#240000
+0!
+#245000
+b0 )
+b11 '
+1!
+#250000
+0!
+#255000
+b10 &
+b11111101 (
+b0 '
+1!
+#260000
+0!
+#265000
+b100000001100000000 /
+1+
+1!
+#270000
+0!
+#275000
+b11 &
+b0 (
+b100000001100000000 ,
+0+
+1!
+#280000
+0!
+#285000
+b11 (
+b1 '
+1!
+#290000
+0!
+#295000
+b10 (
+b10 '
+b10000000101111110100000011 *
+b1 )
+1!
+#300000
+0!
+#305000
+b10000000100000001000000011 *
+b10 )
+b0 (
+b11 '
+1!
+#310000
+0!
+#315000
+b100 &
+b0 '
+b0 )
+1!
+#320000
+0!
+#325000
+1-
+b1000000011 /
+1+
+1!
+#330000
+0!
+#335000
+1!
+#340000
+0!
+#345000
+1!
+#350000
+0!
+#355000
+1!
+#360000
+1.
+0!
+#365000
+1$
+0-
+0+
+b0 &
+1!
+#370000
+0.
+0!

@@ -1,8 +1,26 @@
 # Architecture and integration
 
+## Network top level
+
+Use [int8_network](../rtl/int8_network.sv) for two dense layers sharing one tile. The hidden layer applies ReLU. The output layer returns four signed INT8 scores. Both layers use the arithmetic below.
+
+Drive each payload until its valid and ready signals coincide at a rising edge. A synchronous low reset cancels work and invalidates the model. Reload after reset. While idle, send 18 words on `cfg_data` with `cfg_valid` and `cfg_ready`. Configuration takes priority over features. Pauses are legal, but a partial replacement blocks inference.
+
+| Word index, zero based | Contents |
+|---|---|
+| 0–3 and 9–12 | Hidden and output weight columns respectively. Each column packs four signed bytes, one per output neuron, neuron 0 in the low byte. |
+| 4–7 and 13–16 | One signed INT32 bias per neuron in ascending order. |
+| 8 and 17 | Right shift in bits 4 through 0. Write zero in the unused upper bits. |
+
+Present four signed bytes on `features`, lane 0 first in the low byte. On the `in_valid` and `in_ready` handshake (edge 0), the controller saves the vector. Edges 1–4 issue hidden columns. Edge 6 captures the hidden result. Edges 7–10 issue output columns. After edge 11, `out_valid` qualifies `scores` in the same byte order. Earlier internal values on this bus must be ignored. Earliest transfer is edge 12 with `out_ready` high. The next input can transfer on edge 13. Stalls delay both events.
+
+See [model packing](../sim/network.py) and [waveforms](../README.md#output-waveforms).
+
+## Standalone tile
+
 The accelerator computes a tile of output neurons for a fully connected layer. For a weight matrix with four rows and K columns, present one column and the corresponding activation on each accepted input edge. Larger layers use consecutive tiles, replaying the activation vector for each tile. Zero-pad unused output rows and ignore those result lanes.
 
-## Interface
+### Tile interface
 
 | Signal | Contract |
 |---|---|

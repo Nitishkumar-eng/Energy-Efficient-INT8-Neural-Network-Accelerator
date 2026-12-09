@@ -11,8 +11,10 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
       - run: make all
       - run: make waves
-      - name: Record compact inference trace
-        run: sed 's/^/VCD |/' build/inference.vcd
+      - name: Check published waveform diagrams
+        run: |
+          python3 sim/render.py
+          git diff --exit-code -- docs/waveforms/*.svg
       - uses: actions/upload-artifact@v4
         if: always()
         with:

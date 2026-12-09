@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="499" viewBox="0 0 1200 499">
+<title>01   /   Two-layer inference</title><rect width="100%" height="100%" rx="14" fill="#0c192b"/>
+<text x="25" y="39" fill="#dbeafe" font-size="25" font-family="DejaVu Sans, sans-serif" text-anchor="start">01   /   Two-layer inference</text>
+<text x="1170" y="38" fill="#93c5fd" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="end">PRE-EDGE SAMPLES   /   10 ns</text>
+<text x="25" y="80" fill="#9fb3cf" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">Rising edge</text>
+<text x="213" y="80" fill="#5eead4" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0</text>
+<path d="M182 90 V441" stroke="#253953"/>
+<text x="275" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">1</text>
+<path d="M244 90 V441" stroke="#253953"/>
+<text x="337" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">2</text>
+<path d="M306 90 V441" stroke="#253953"/>
+<text x="399" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">3</text>
+<path d="M368 90 V441" stroke="#253953"/>
+<text x="461" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">4</text>
+<path d="M430 90 V441" stroke="#253953"/>
+<text x="523" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">5</text>
+<path d="M492 90 V441" stroke="#253953"/>
+<text x="585" y="80" fill="#5eead4" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">6</text>
+<path d="M554 90 V441" stroke="#253953"/>
+<text x="647" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">7</text>
+<path d="M616 90 V441" stroke="#253953"/>
+<text x="709" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">8</text>
+<path d="M678 90 V441" stroke="#253953"/>
+<text x="771" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">9</text>
+<path d="M740 90 V441" stroke="#253953"/>
+<text x="833" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">10</text>
+<path d="M802 90 V441" stroke="#253953"/>
+<text x="895" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">11</text>
+<path d="M864 90 V441" stroke="#253953"/>
+<text x="957" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">12</text>
+<path d="M926 90 V441" stroke="#253953"/>
+<text x="1019" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">13</text>
+<path d="M988 90 V441" stroke="#253953"/>
+<text x="1081" y="80" fill="#a8bbd5" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">14</text>
+<path d="M1050 90 V441" stroke="#253953"/>
+<text x="1143" y="80" fill="#5eead4" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="middle">15</text>
+<path d="M1112 90 V441" stroke="#253953"/>
+<text x="25" y="115" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">in_valid</text>
+<polyline points="182,98 244,98 244,120 306,120 306,120 368,120 368,120 430,120 430,120 492,120 492,120 554,120 554,120 616,120 616,120 678,120 678,120 740,120 740,120 802,120 802,120 864,120 864,120 926,120 926,120 988,120 988,120 1050,120 1050,120 1112,120 1112,120 1174,120" fill="none" stroke="#5eead4" stroke-width="3"/>
+<text x="25" y="158" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">in_ready</text>
+<polyline points="182,141 244,141 244,163 306,163 306,163 368,163 368,163 430,163 430,163 492,163 492,163 554,163 554,163 616,163 616,163 678,163 678,163 740,163 740,163 802,163 802,163 864,163 864,163 926,163 926,163 988,163 988,163 1050,163 1050,163 1112,163 1112,163 1174,163" fill="none" stroke="#5eead4" stroke-width="3"/>
+<text x="25" y="201" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">state</text>
+<rect x="184" y="179" width="58" height="32" rx="6" fill="#20334e"/>
+<text x="213.0" y="200" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Idle</text>
+<rect x="246" y="179" width="244" height="32" rx="6" fill="#174a57"/>
+<text x="368.0" y="200" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Hidden</text>
+<rect x="494" y="179" width="120" height="32" rx="6" fill="#174a57"/>
+<text x="554.0" y="200" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Drain</text>
+<rect x="618" y="179" width="244" height="32" rx="6" fill="#174a57"/>
+<text x="740.0" y="200" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Output</text>
+<rect x="866" y="179" width="306" height="32" rx="6" fill="#174a57"/>
+<text x="1019.0" y="200" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Wait</text>
+<text x="25" y="244" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">vector_reg</text>
+<rect x="184" y="222" width="58" height="32" rx="6" fill="#20334e"/>
+<text x="213.0" y="243" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0 0 0 0</text>
+<rect x="246" y="222" width="368" height="32" rx="6" fill="#174a57"/>
+<text x="430.0" y="243" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">-3 2 0 0</text>
+<rect x="618" y="222" width="554" height="32" rx="6" fill="#174a57"/>
+<text x="895.0" y="243" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0 3 2 0</text>
+<text x="25" y="287" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">tile_valid</text>
+<polyline points="182,292 244,292 244,292 306,292 306,292 368,292 368,292 430,292 430,292 492,292 492,292 554,292 554,270 616,270 616,292 678,292 678,292 740,292 740,292 802,292 802,292 864,292 864,292 926,292 926,270 988,270 988,270 1050,270 1050,270 1112,270 1112,270 1174,270" fill="none" stroke="#5eead4" stroke-width="3"/>
+<text x="25" y="330" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">scores</text>
+<rect x="184" y="308" width="368" height="32" rx="6" fill="#20334e"/>
+<text x="368.0" y="329" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0 0 0 0</text>
+<rect x="556" y="308" width="368" height="32" rx="6" fill="#174a57"/>
+<text x="740.0" y="329" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0 3 2 0</text>
+<rect x="928" y="308" width="244" height="32" rx="6" fill="#174a57"/>
+<text x="1050.0" y="329" fill="#e2f2ff" font-size="14" font-family="DejaVu Sans, sans-serif" text-anchor="middle">3 2 0 0</text>
+<text x="25" y="373" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">out_valid</text>
+<polyline points="182,378 244,378 244,378 306,378 306,378 368,378 368,378 430,378 430,378 492,378 492,378 554,378 554,378 616,378 616,378 678,378 678,378 740,378 740,378 802,378 802,378 864,378 864,378 926,378 926,356 988,356 988,356 1050,356 1050,356 1112,356 1112,356 1174,356" fill="none" stroke="#5eead4" stroke-width="3"/>
+<text x="25" y="416" fill="#dbeafe" font-size="16" font-family="DejaVu Sans, sans-serif" text-anchor="start">out_ready</text>
+<polyline points="182,421 244,421 244,421 306,421 306,421 368,421 368,421 430,421 430,421 492,421 492,421 554,421 554,421 616,421 616,421 678,421 678,421 740,421 740,421 802,421 802,421 864,421 864,421 926,421 926,421 988,421 988,421 1050,421 1050,421 1112,421 1112,399 1174,399" fill="none" stroke="#5eead4" stroke-width="3"/>
+<text x="25" y="476" fill="#fcd38b" font-size="17" font-family="DejaVu Sans, sans-serif" text-anchor="start">0 · Accept (−3, 2, 0, 0)    |    6 · Capture hidden vector    |    12–14 · Stall    |    15 · Transfer (3, 2, 0, 0)</text>
+</svg>
