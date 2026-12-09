@@ -11,6 +11,8 @@ jobs:
       - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
       - run: make all
       - run: make waves
+      - name: Record compact inference trace
+        run: sed 's/^/VCD |/' build/inference.vcd
       - uses: actions/upload-artifact@v4
         if: always()
         with:
@@ -18,4 +20,4 @@ jobs:
           path: |
             build/*.log
             build/*.vcd
-            build/netlist.json
+            build/*.json
