@@ -8,6 +8,12 @@ A streaming SystemVerilog core computes four dense-layer outputs in parallel. Ea
 
 [Architecture and interface](docs/architecture.md) · [Verification and activity measurements](docs/results.md) · [RTL](rtl/int8_accel.sv)
 
+## Comparative PPA
+
+[Mapped tile comparison](ppa/results.md) · [Baseline timing and power](ppa/0.sta) · [Isolated timing and power](ppa/1.sta)
+
+At the Nangate45 typical corner, operand isolation increased mapped cell area by 2.38%, improved the estimated setup frequency by 3.08% and lowered vectorless power by 1.13%. These estimates cover the four-lane tile at 100 MHz. The sparse RTL activity experiment below measures a different quantity. Run `make ppa` to reproduce both analyses.
+
 ## Output waveforms
 
 [Download the Icarus VCD](https://raw.githubusercontent.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/main/docs/waveforms/inference.vcd) · [Simulation run](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/runs/48381363094) · [Rendering script](sim/render.py)

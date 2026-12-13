@@ -36,3 +36,8 @@ network: build/network
 	cat build/network.log
 	grep -q '^PASS network' build/network.log
 	yosys -ql build/network-synth.log -p 'read_verilog -sv rtl/int8_accel.sv rtl/int8_network.sv; synth -top int8_network; check -assert; stat; write_json build/network.json'
+
+.PHONY: ppa
+ppa:
+	$(MAKE) test SEEDS="17 101 2027"
+	sh ppa/run.sh

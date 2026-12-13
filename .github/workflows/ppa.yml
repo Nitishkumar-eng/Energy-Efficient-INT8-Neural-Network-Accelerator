@@ -1,0 +1,22 @@
+name: Comparative PPA
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  compare:
+    runs-on: ubuntu-24.04
+    container: debian:trixie
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: apt-get update && apt-get install -y make curl ca-certificates iverilog yosys opensta python3
+      - run: make ppa
+      - run: cat build/ppa/results.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: comparative-ppa
+          path: |
+            build/ppa/*.sta
+            build/ppa/*.map
+            build/ppa/*.md
+            build/run-*.log
