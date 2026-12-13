@@ -1,0 +1,25 @@
+name: Routed tile and gate activity
+on:
+  push:
+    paths: ['physical/**','rtl/int8_accel.sv','.github/workflows/layout.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  route:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y yosys iverilog
+      - run: bash physical/run.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: routed-tile
+          path: |
+            build/results/**/6_final.*
+            build/reports/
+            build/image.txt
+            build/gate.vcd
+            build/measured.log
