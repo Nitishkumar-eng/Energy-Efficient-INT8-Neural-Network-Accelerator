@@ -4,11 +4,13 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    container: debian:trixie
     timeout-minutes: 10
     steps:
+      - run: apt-get update && apt-get install -y make python3 git ca-certificates iverilog yosys=0.52-2
       - uses: actions/checkout@v4
-      - run: sudo apt-get update && sudo apt-get install -y iverilog yosys
+      - run: git config --global --add safe.directory "$GITHUB_WORKSPACE"
       - run: make all
       - run: make waves
       - name: Check published waveform diagrams

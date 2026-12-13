@@ -9,7 +9,7 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: apt-get update && apt-get install -y make curl ca-certificates iverilog yosys opensta python3
+      - run: apt-get update && apt-get install -y make curl ca-certificates iverilog yosys=0.52-2 opensta python3
       - run: make ppa
       - run: cat build/ppa/results.md >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
