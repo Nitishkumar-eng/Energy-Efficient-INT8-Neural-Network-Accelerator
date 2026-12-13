@@ -1,0 +1,28 @@
+name: Routed baseline and gate activity
+on:
+  push:
+    paths: ['physical/*.sv','physical/*.tcl','physical/*.sh','physical/*.sdc','physical/*.mk','rtl/int8_accel.sv','.github/workflows/baseline.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  route:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y yosys iverilog
+      - run: |
+          sed -i "s/integer ISOLATE = 1/integer ISOLATE = 0/" rtl/int8_accel.sv
+          grep -q "integer ISOLATE = 0" rtl/int8_accel.sv
+      - run: bash physical/run.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: routed-baseline
+          path: |
+            build/results/**/6_final.*
+            build/reports/
+            build/image.txt
+            build/gate.vcd
+            build/measured.log
