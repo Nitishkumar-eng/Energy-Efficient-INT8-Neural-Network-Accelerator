@@ -10,6 +10,8 @@ A streaming SystemVerilog core computes four dense-layer outputs in parallel. Ea
 
 ## Comparative PPA
 
+[Post-route comparison](ppa/routed.md) · Both tiles met 10 ns. Under identical sparse gate-level traffic, isolation increased estimated power from 0.803 to 0.831 mW (+3.51%).
+
 [Mapped tile comparison](ppa/results.md) · [Baseline timing and power](ppa/0.sta) · [Isolated timing and power](ppa/1.sta)
 
 At the Nangate45 typical corner, operand isolation increased mapped cell area by 2.38%, improved the estimated setup frequency by 3.08% and lowered vectorless power by 1.13%. These estimates cover the four-lane tile at 100 MHz. The sparse RTL activity experiment below measures a different quantity. Run `make ppa` to reproduce both analyses.
