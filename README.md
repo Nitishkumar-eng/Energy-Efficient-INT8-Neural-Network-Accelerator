@@ -1,6 +1,6 @@
 # Energy-Efficient INT8 Neural Network Accelerator
 
-[![RTL regression and synthesis](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml/badge.svg)](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml)
+[![CI status](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 [The network controller](rtl/int8_network.sv) runs a **4 → 4 → 4** fully connected network in hardware. Load the model once, then send one packed feature vector per inference. The controller reuses one compute tile for both layers and feeds the hidden ReLU result back internally.
 
@@ -8,7 +8,7 @@ A streaming SystemVerilog core computes four dense-layer outputs in parallel. Ea
 
 [Architecture and interface](docs/architecture.md) · [Verification and activity measurements](docs/results.md) · [RTL](rtl/int8_accel.sv)
 
-[Waveforms](#output-waveforms) · [Mapped PPA](ppa/results.md) · [Routed PPA](ppa/routed.md) · [CI](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions) · [Releases](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/releases) · [MIT](LICENSE)
+[Waveforms](#output-waveforms) · [Mapped PPA](ppa/results.md) · [Routed PPA](ppa/routed.md) · [CI](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions) · [Releases](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/releases)
 
 | Verification | Details |
 |---|---|
