@@ -8,6 +8,14 @@ A streaming SystemVerilog core computes four dense-layer outputs in parallel. Ea
 
 [Architecture and interface](docs/architecture.md) · [Verification and activity measurements](docs/results.md) · [RTL](rtl/int8_accel.sv)
 
+[Waveforms](#output-waveforms) · [Mapped PPA](ppa/results.md) · [Routed PPA](ppa/routed.md) · [CI](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions) · [Releases](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/releases) · [MIT](LICENSE)
+
+| Verification | Details |
+|---|---|
+| [Run locally](#run-locally) | `make all` after setup |
+| Regression | 1,056 tile packets and 337 network inferences across 17 models. |
+| Scope | Power estimates refer to the four-lane tile at the documented activity and process corner. |
+
 ## Comparative PPA
 
 [Post-route comparison](ppa/routed.md) · Both tiles met 10 ns. Under identical sparse gate-level traffic, isolation increased estimated power from 0.803 to 0.831 mW (+3.51%).
