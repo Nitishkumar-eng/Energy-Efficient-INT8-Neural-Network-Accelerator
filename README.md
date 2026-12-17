@@ -1,6 +1,9 @@
-# Energy-Efficient INT8 Neural Network Accelerator
+# ![Energy-Efficient INT8 Neural Network Accelerator · 337 RTL inferences](docs/overview.svg)
 
-[![CI status](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml) [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![CI status](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml/badge.svg?branch=main)](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions/workflows/rtl.yml) [![MIT](https://img.shields.io/badge/license-MIT-087f70)](LICENSE)
+
+**[Why did operand isolation increase estimated power on the sparse trace?](ppa/routed.md)**  
+[Compute tile](#compute-tile) · [Run locally](#run-locally) · [Engineering portfolio](https://github.com/Nitishkumar-eng)
 
 [The network controller](rtl/int8_network.sv) runs a **4 → 4 → 4** fully connected network in hardware. Load the model once, then send one packed feature vector per inference. The controller reuses one compute tile for both layers and feeds the hidden ReLU result back internally.
 
@@ -8,7 +11,7 @@ A streaming SystemVerilog core computes four dense-layer outputs in parallel. Ea
 
 [Architecture and interface](docs/architecture.md) · [Verification and activity measurements](docs/results.md) · [RTL](rtl/int8_accel.sv)
 
-[Waveforms](#output-waveforms) · [Mapped PPA](ppa/results.md) · [Routed PPA](ppa/routed.md) · [CI](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/actions) · [Releases](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/releases)
+[Waveforms](#output-waveforms) · [Mapped PPA](ppa/results.md) · [Routed PPA](ppa/routed.md) · [Releases](https://github.com/Nitishkumar-eng/Energy-Efficient-INT8-Neural-Network-Accelerator/releases)
 
 | Verification | Details |
 |---|---|
